@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: songmp3
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: YOUTUBE_COOKIE
+        sync: false
